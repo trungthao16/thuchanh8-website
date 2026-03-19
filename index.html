@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thực Hành 8 - Website Cá Nhân</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+    }
+    header {
+      background: rgba(15, 23, 42, 0.9);
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: auto;
+    }
+    nav h1 { color: #38bdf8; font-size: 24px; }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #f8fafc;
+      font-weight: bold;
+    }
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+    .hero p {
+      max-width: 700px;
+      font-size: 20px;
+      margin-bottom: 30px;
+      color: #cbd5e1;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #0ea5e9; }
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+    .section h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #7dd3fc;
+      text-align: center;
+    }
+    .about, .contact {
+      text-align: center;
+      color: #cbd5e1;
+    }
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: rgba(255,255,255,0.06);
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .card h4 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(15, 23, 42, 0.95);
+      color: #94a3b8;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 34px; }
+      nav { flex-direction: column; gap: 10px; }
+      nav ul { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>My Website</h1>
+      <ul>
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Xin chào, mình là sinh viên CNTT</h2>
+    <p>
+      Đây là website cá nhân được tạo để hoàn thành Thực hành 8 môn Các nền tảng phát triển phần mềm.
+      Website này có thể deploy trên InfinityFree, GitHub Pages và Netlify.
+    </p>
+    <a href="#about" class="btn">Xem thêm</a>
+  </section>
+
+  <section class="section about" id="about">
+    <h3>Giới thiệu</h3>
+    <p>
+      Mình đang học về lập trình web và phát triển phần mềm. Đây là sản phẩm demo gồm giao diện tĩnh,
+      có thể sử dụng để nộp bài thực hành và triển khai trên nhiều nền tảng hosting miễn phí.
+    </p>
+  </section>
+
+  <section class="section" id="skills">
+    <h3>Kỹ năng</h3>
+    <div class="skills">
+      <div class="card">
+        <h4>HTML</h4>
+        <p>Xây dựng cấu trúc nội dung website.</p>
+      </div>
+      <div class="card">
+        <h4>CSS</h4>
+        <p>Thiết kế giao diện đẹp, hiện đại và responsive.</p>
+      </div>
+      <div class="card">
+        <h4>JavaScript</h4>
+        <p>Thêm tương tác cơ bản cho website.</p>
+      </div>
+      <div class="card">
+        <h4>Deploy</h4>
+        <p>Triển khai website lên GitHub Pages, Netlify và InfinityFree.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h3>Liên hệ</h3>
+    <p>Email: your-email@example.com</p>
+    <p>GitHub: github.com/your-username</p>
+  </section>
+
+  <footer>
+    <p>© 2026 - Website Thực Hành 8</p>
+  </footer>
+</body>
+</html>
